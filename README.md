@@ -2,6 +2,19 @@
 
 Sighthound Video is the open-source legacy release of Sighthound's intelligent video management system (VMS). It combines camera management, recording, search, rule-based alerts, and computer-vision-assisted object detection in a desktop application for Windows and macOS.
 
+## Hosted service changes, November 2026
+
+Sighthound has retired two hosted services:
+
+* Mobile push notifications.
+* IFTTT integration. Existing applets no longer receive Sighthound Video events.
+
+The desktop app keeps recording and detecting as before. If you rely on IFTTT applets, [contact support](https://support.sighthound.com/new/) and we'll help with options.
+
+## Licenses and Pro access
+
+Existing purchased licenses do not expire. Licenses and Pro access are handled manually: [create a Sighthound account](https://accounts.sighthound.com/#/account), then [contact support](https://support.sighthound.com/new/) with the account email. For more, see the [Sighthound Video product page](https://www.sighthound.com/products/sighthound-video).
+
 ## Project status
 
 Sighthound Video is a legacy product and is no longer under active development as a packaged commercial application. The latest packaged legacy release referenced by the public Sighthound support knowledgebase is Sighthound Video 7.0.16.
